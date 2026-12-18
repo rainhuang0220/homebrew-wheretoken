@@ -5,23 +5,23 @@ class Wheretoken < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.25/wheretoken_darwin_arm64.tar.gz"
-      sha256 "86d832f5d1fb22429a33b461d970c6cb7dd1285edc2fdca8023ceefa25ded3a8"
+      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.26/wheretoken_darwin_arm64.tar.gz"
+      sha256 "33789e622672637c52c73a99a1121553943a5111d5c05354b7ddf01dc5e7404e"
     end
     on_intel do
-      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.25/wheretoken_darwin_amd64.tar.gz"
-      sha256 "4c2294102c9287f3fe6b3ef5c730a76a846f2e2ecbdee45b2639d438dcfb8487"
+      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.26/wheretoken_darwin_amd64.tar.gz"
+      sha256 "4b05e0257a5bc2bfcc294d7ec4e3f47ddcd9f73ccb4265c22f4b0649e1e65823"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.25/wheretoken_linux_arm64.tar.gz"
-      sha256 "9f6f153b7616fcdbf13fe44f261e9187033b317010485acc46e4ebcdaf2985c0"
+      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.26/wheretoken_linux_arm64.tar.gz"
+      sha256 "7f5598fa3c122a0ae03a9ae19b29e0b9ef4f94cc697ed440dbe6fc31c24a11d3"
     end
     on_intel do
-      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.25/wheretoken_linux_amd64.tar.gz"
-      sha256 "4d26ff8dec4d343624a32fcde106724d9e87a3ef9f99d3cf6cccb2bfa361e576"
+      url "https://github.com/rainhuang0220/whereToken/releases/download/v0.7.26/wheretoken_linux_amd64.tar.gz"
+      sha256 "aed0ce5219e0d8f25c3e1912fbbc7d97d9ea9fce7294fe780ea5db8b1aaba02d"
     end
   end
 
