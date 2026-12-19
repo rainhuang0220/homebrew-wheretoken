@@ -7,4 +7,4 @@ brew tap rainhuang0220/wheretoken
 brew install wheretoken
 ```
 
-Pinned to **v0.1.1**. GitHub Release binaries are currently unsigned.
+The [formula](Formula/wheretoken.rb) lists the current version and SHA-256 checksums. GitHub Release binaries are currently unsigned.
